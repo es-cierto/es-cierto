@@ -25,13 +25,13 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
-    "oxlint-tsgolint": "7.0.2005",
-    "promptfoo": "^0.125.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "promptfoo": "^0.127.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.152.0"
+    "wrangler": "^4.171.0"
   },
   "engines": {
     "node": ">=24.17.0"
